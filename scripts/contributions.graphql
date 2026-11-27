@@ -1,0 +1,14 @@
+query {
+  user(login: "ShreyashPoddar") {
+    repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
+    followers { totalCount }
+    contributionsCollection {
+      totalCommitContributions
+      restrictedContributionsCount
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { date contributionCount } }
+      }
+    }
+  }
+}
