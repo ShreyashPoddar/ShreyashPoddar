@@ -1,26 +1,15 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Shreyash%20Poddar&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%C2%B7%20Agentic%20AI%20%C2%B7%20AI%20Safety%20%C2%B7%20Quantum%20%C2%B7%20Security&descSize=20&descAlignY=58" alt="header" width="100%"/>
+<a href="https://shreyashpoddar.pages.dev"><img src="assets/hero.svg" width="100%" alt="Shreyash Poddar — AI security · interpretability · software · quantum"/></a>
 
-<a href="https://github.com/ShreyashPoddar/llm-firewall">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=720&height=40&lines=Building+Agentic+AI+systems+%F0%9F%A4%96;Defending+AI+agents+from+prompt+injection+%F0%9F%9B%A1%EF%B8%8F;Explainable+%26+fair+ML+%E2%9A%96%EF%B8%8F;On-device+AI+%C2%B7+Android+%C2%B7+Kotlin+%F0%9F%93%B1;Simulating+quantum+protocols+%E2%9A%9B%EF%B8%8F;Secure+backends+%26+hardware-aware+quantum+compilation+%F0%9F%94%90;Full-stack+from+DB+to+UI+%F0%9F%94%A5;Always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=ShreyashPoddar&color=00d9ff&style=flat-square&label=PROFILE+VIEWS)
-![CGPA](https://img.shields.io/badge/CGPA-9.92-00d9ff?style=flat-square&labelColor=0d1117)
-![SGPA](https://img.shields.io/badge/SGPA_10.0-3_of_4_semesters-22c55e?style=flat-square&labelColor=0d1117)
-![Merit Scholar](https://img.shields.io/badge/Merit_Scholarship-SRM-f59e0b?style=flat-square&labelColor=0d1117)
-![Location](https://img.shields.io/badge/Chennai-India-ff6f00?style=flat-square&labelColor=0d1117)
-![Status](https://img.shields.io/badge/Technical_Director-ECHO_SRM-8e75b2?style=flat-square&labelColor=0d1117)
+[![GitHub](https://img.shields.io/badge/GitHub-ShreyashPoddar-181717?style=for-the-badge&logo=github)](https://github.com/ShreyashPoddar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shreyash-poddar-216938328)
+[![Email](https://img.shields.io/badge/Email-shreyashpoddar2006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreyashpoddar2006@gmail.com)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ShreyashPoddar-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ShreyashPoddar)
 
 </div>
 
----
-
-## ⚡ About Me
+<img src="assets/ch01.svg" width="100%" alt="01 About"/>
 
 ```python
 shreyash = {
@@ -37,9 +26,30 @@ shreyash = {
 }
 ```
 
----
+<img src="assets/ch02.svg" width="100%" alt="02 By the numbers"/>
 
-## 🛠️ Tech Arsenal
+<img src="assets/numbers.svg" width="100%" alt="CGPA 9.92 · F1 0.88 on unseen email injections · 450K+ shots on IBM quantum hardware · thousands of students on SEPS 2.0"/>
+
+<img src="assets/ch03.svg" width="100%" alt="03 Projects"/>
+
+<div align="center">
+
+<a href="https://github.com/ShreyashPoddar/llm-firewall"><img src="assets/p-firewall.svg" width="49%" alt="LLM Firewall"/></a>
+<a href="https://github.com/ShreyashPoddar/PersonalAssistantAgent"><img src="assets/p-paa.svg" width="49%" alt="PAA"/></a>
+<a href="https://github.com/ShreyashPoddar/SafeSlope-NER"><img src="assets/p-slope.svg" width="49%" alt="SafeSlope-NER"/></a>
+<a href="https://github.com/ShreyashPoddar/AuraHRSystem"><img src="assets/p-aura.svg" width="49%" alt="AuraHR"/></a>
+<a href="https://github.com/ShreyashPoddar/SEPS-2.0"><img src="assets/p-seps.svg" width="49%" alt="SEPS 2.0"/></a>
+<a href="https://github.com/ShreyashPoddar/QuantumSimulator"><img src="assets/p-quantum.svg" width="49%" alt="Quantum"/></a>
+
+<sub>LLM Firewall · <a href="https://huggingface.co/ShreyashPoddar/llm-firewall-deberta-v3-small">model</a> · <a href="https://huggingface.co/spaces/ShreyashPoddar/llm-firewall-demo">live demo</a> · <a href="https://www.lesswrong.com/posts/8oGjCgd5wGTihtuLk/a-small-prompt-injection-detector-that-catches-injections-1">write-up</a></sub>
+
+</div>
+
+<img src="assets/ch04.svg" width="100%" alt="04 Research"/>
+
+<img src="assets/research.svg" width="100%" alt="Confidential research: safety-by-design language model, explainable AI for loan approval, quantum-native backend security"/>
+
+<img src="assets/ch05.svg" width="100%" alt="05 Stack"/>
 
 ### 💻 Languages
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white) ![XML](https://img.shields.io/badge/XML-0060AC?style=for-the-badge&logo=xml&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
@@ -62,9 +72,7 @@ shreyash = {
 ### ☁️ Cloud, DevOps & Tools
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![WSL](https://img.shields.io/badge/WSL-0078D6?style=for-the-badge&logo=linux&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![HF Spaces](https://img.shields.io/badge/HF%20Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
-
-## 🛡️ LLMs · AI Safety · Explainable ML
+### 🛡️ LLMs · AI Safety · Explainable ML
 
 <details open>
 <summary><b>🤗 LLM Engineering &amp; Hugging Face</b> — fine-tuning, sparse models, quantization, evaluation</summary>
@@ -92,7 +100,7 @@ shreyash = {
 
 ---
 
-## 📱 Android &amp; On-device AI
+### 📱 Android &amp; On-device AI
 
 <details open>
 <summary><b>🏗️ Architecture &amp; Jetpack</b></summary>
@@ -144,7 +152,7 @@ shreyash = {
 
 ---
 
-## ⚛️ Quantum · 🔐 Security · 🔬 Research
+### ⚛️ Quantum · 🔐 Security · 🔬 Research
 
 <details>
 <summary><b>⚛️ Quantum Computing</b> — circuits, compilation, noise &amp; measurement</summary>
@@ -178,32 +186,10 @@ shreyash = {
 
 </details>
 
-<details>
-<summary><b>🔬 Research</b> — ongoing, confidential 🔒</summary>
-<br/>
 
-| Project | Status |
-| :-- | :-- |
-| 🧠 JEPA-based local AI model | Confidential |
-| ⚖️ Explainable AI (XAI) for loan approval | Confidential |
-| ⚛️ Quantum-native backend development &amp; cybersecurity systems | Confidential |
 
-</details>
 
----
-
-## 🚀 Flagship Projects
-
-| Project | What it does | Stack |
-| :-- | :-- | :-- |
-| 🛡️ **[LLM Firewall](https://github.com/ShreyashPoddar/llm-firewall)** · [model](https://huggingface.co/ShreyashPoddar/llm-firewall-deberta-v3-small) · [live demo](https://huggingface.co/spaces/ShreyashPoddar/llm-firewall-demo) · [write-up](https://www.lesswrong.com/posts/8oGjCgd5wGTihtuLk/a-small-prompt-injection-detector-that-catches-injections-1) | Prompt-injection detector for AI agents, evaluated on sources it never saw in training. On indirect injections hidden in emails: **F1 0.882 vs 0.570** for the ProtectAI baseline. Reports false positives, long-document position, perturbation robustness and failure cases | `PyTorch` `Transformers` `DeBERTa-v3` `scikit-learn` `transformers.js` `HF Spaces` |
-| 🤖 **[PAA — Personal Assistant Agent](https://github.com/ShreyashPoddar/PersonalAssistantAgent)** | Private, on-device Android assistant that turns WhatsApp/Telegram chats and voice commands into scheduled, reminded tasks. Understands English + Hinglish, hands-free wake word, encrypted storage | `Kotlin` `Jetpack Compose` `Hilt` `Room` `SQLCipher` `Gemma 3n` `MediaPipe` `Gemini` `Vosk` `WorkManager` |
-| ⛰️ **[SafeSlope-NER](https://github.com/ShreyashPoddar/SafeSlope-NER)** | Landslide monitoring &amp; emergency-response platform: IoT telemetry, ML hazard scoring, GIS, WhatsApp reporting, CAP alerts | `FastAPI` `React` `PostGIS` `Redis` `Twilio` |
-| 🧑‍💼 **[AuraHR](https://github.com/ShreyashPoddar/AuraHRSystem)** | Agentic AI recruitment &amp; talent-intelligence platform, built during my NeevCloud internship: resume intake, LLM evaluation, technical verification, interviews, hiring analytics | `Next.js` `Node.js` `PostgreSQL` `Prisma` `Redis` `AWS` |
-
----
-
-## 🏆 Achievements
+<img src="assets/ch06.svg" width="100%" alt="06 Track record"/>
 
 | | Achievement | When |
 | :-: | :-- | :-- |
@@ -213,36 +199,13 @@ shreyash = {
 | 🥉 | **3rd place, Tech Mesh Grand Prix (Swap Edition)** — Dept. of Computing Technologies, SRM | 09/2025 |
 | 🎤 | **Best Presentation, Pythoneers: Code, Create and Conquer** — ACM SIGCHI, SRM | 08/2024 |
 
----
+| Role | Where | When |
+| :-- | :-- | :-- |
+| **Technical Director** | ECHO SRM — plans and builds websites and tools for SRM students, from first plan to launch | 08/2026 – present |
+| **Software Development Intern** | NeevCloud — built AuraHR, an agentic AI hiring platform | 04/2026 – 07/2026 |
+| **Manager** | Cherry+ Network Club — ran the technical side of events for hundreds of students | 09/2024 – 05/2026 |
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ShreyashPoddar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyashPoddar&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="top languages"/>
-
-<img src="https://streak-stats.demolab.com/?user=ShreyashPoddar&theme=tokyonight&hide_border=true" alt="streak"/>
-
-</div>
-
----
-
-## 📌 Pinned Repos
-
-<div align="center">
-
-<img height="150" alt="LLM Firewall" src="https://github-readme-stats.vercel.app/api/pin/?username=ShreyashPoddar&repo=llm-firewall&theme=tokyonight&hide_border=true"/>
-<img height="150" alt="PAA" src="https://github-readme-stats.vercel.app/api/pin/?username=ShreyashPoddar&repo=PersonalAssistantAgent&theme=tokyonight&hide_border=true"/>
-<img height="150" alt="SafeSlope-NER" src="https://github-readme-stats.vercel.app/api/pin/?username=ShreyashPoddar&repo=SafeSlope-NER&theme=tokyonight&hide_border=true"/>
-<img height="150" alt="SEPS 2.0" src="https://github-readme-stats.vercel.app/api/pin/?username=ShreyashPoddar&repo=SEPS-2.0&theme=tokyonight&hide_border=true"/>
-<img height="150" alt="QuantumSimulator" src="https://github-readme-stats.vercel.app/api/pin/?username=ShreyashPoddar&repo=QuantumSimulator&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 🌐 Let's Connect
+<img src="assets/ch07.svg" width="100%" alt="07 Connect"/>
 
 <div align="center">
 
@@ -251,12 +214,6 @@ shreyash = {
 [![Email](https://img.shields.io/badge/Email-shreyashpoddar2006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreyashpoddar2006@gmail.com)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ShreyashPoddar-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ShreyashPoddar)
 
-<br/>
-
-```
-[ Shipping code. Breaking boundaries. Building the future. ]
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt="footer"/>
+<a href="https://shreyashpoddar.pages.dev"><img src="assets/footer.svg" width="100%" alt="Always shipping. Always reading the docs first."/></a>
 
 </div>

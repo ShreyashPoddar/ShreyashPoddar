@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="92" viewBox="0 0 1000 92" fill="none"><style>
+.s{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', monospace}
+.c{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.pulse{animation:pl 6s cubic-bezier(.37,0,.63,1) infinite}
+@keyframes pl{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(760px);opacity:0}}
+.n{animation:nb 4s ease-in-out infinite alternate}
+@keyframes nb{from{stroke-opacity:.45}to{stroke-opacity:1}}
+</style><defs><linearGradient id="pg"><stop offset="0" stop-color="#d4a24c" stop-opacity="0"/><stop offset="1" stop-color="#f2c97a"/></linearGradient></defs><rect x="0.5" y="0.5" width="999" height="91" rx="14" fill="#0b0c0e" stroke="#23262c"/><text x="30" y="64" class="s n" font-size="52" font-weight="300" fill="none" stroke="#d4a24c" stroke-width="1">06</text><text x="118" y="44" class="s" font-size="24" fill="#ece6d8" font-weight="600" text-anchor="start" >Track record</text><text x="118" y="68" class="m" font-size="11" fill="#8d877b" font-weight="400" text-anchor="start" letter-spacing="2.5">ACHIEVEMENTS &amp; EXPERIENCE</text><line x1="430" y1="46" x2="970" y2="46" stroke="#23262c"/><rect class="pulse" x="210" y="45" width="60" height="2" rx="1" fill="url(#pg)"/><circle cx="970" cy="46" r="3" fill="#d4a24c"/></svg>
